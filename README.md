@@ -1,6 +1,6 @@
 # Karl Shultz
 **Senior QA Engineer**  
-Wake Forest, North Carolina | karl.shultz@gmail.com | [LinkedIn](https://www.linkedin.com/in/karl-shultz-9386949/) | [GitHub](https://github.com/krshultz)
+Wake Forest, North Carolina | karl.shultz@gmail.com | [LinkedIn](https://www.linkedin.com/in/karl-shultz-9386949/) | [GitHub](https://github.com/krshultz) | [Web Resume](https://krshultz.github.io/resume/)
 
 ## Summary
 
@@ -23,8 +23,8 @@ I know when to reach for clever automation and when manual testing is the better
 ## Career Highlights
 
 - **Prolific defect finder:** Opened over 250 bugs and improvements in just over a year on Tanium Enforce, and was later consistently the highest bug-opener on Tanium Comply by a significant margin
-- **Park (Claude Code skill):** Captures side findings mid-test, then walks them through structured triage; read-only AI subagents verify each finding against the source code at a pinned commit
-- **Socratest (Claude Code skill):** Quizzes the tester on how a change could fail before testing begins
+- **Park (Claude Code skills):** Captures side findings mid-test, then triages them cheapest-first: a quick pre-sort, a human checkpoint, then AI subagents that check the source code or reproduce the bug in a browser
+- **Socratest and Worst Case (Claude Code skills):** Quiz the tester on how a change could fail before testing begins; afterward, assess the risk of whatever went untested, labeling each claim verified or reasoned
 - **QA leadership:** Managed 8 direct reports across about 6 product teams; helped grow Tanium's North American QA team to 25 engineers and launch its Krakow, Poland QA team
 
 ## Experience
@@ -36,8 +36,9 @@ I know when to reach for clever automation and when manual testing is the better
 E-commerce platform for collectible card games, comics, and gaming merchandise (ASP.NET MVC, AWS), where AI agents plan, implement, review, and test each change, with human approval at every gate.
 
 - Serve as the human-in-the-loop quality gate for AI-written code: test each change on the test server, post evidence-backed results, and decide whether it advances to merge or returns for revisions
+- Test the AI as well as the app: verify agents' claims against code and live behavior; traced a flawed AI-written test plan to its cause and shipped a rule that every check must cite its source
 - Extended the team's AI browser-testing agent with pre-run checks, data-safety rules, structured reporting, and a Playwright MCP mode for third-party payment windows
-- Found high-impact defects in payment, gift card, checkout, and order workflows through exploratory testing; traced root causes through the C# source and documented them with commit-pinned evidence
+- Found high-impact defects in payment, gift card, checkout, order, and access-control workflows through AI-paired exploratory testing; traced root causes in the C# source with commit-pinned evidence
 - Authored the QA roadmap (test data optimization, unit, API, and end-to-end testing, CI quality gates, process) after assessing existing test coverage
 
 ### Tanium *(July 2020 – June 2026)*
@@ -55,10 +56,7 @@ Returned to an individual contributor role after a company-wide restructuring el
 
 **QA Engineering Manager | November 2021 – March 2024**
 
-Managed 8 direct reports across about 6 product teams, providing technical direction and career development.
-
 - Helped move the organization from ad-hoc releases to a structured semi-annual bundle release process
-- Co-authored the job description for Tanium's first Staff QA Engineer role
 
 **Senior Quality Assurance Engineer | July 2020 – November 2021**
 
